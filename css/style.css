@@ -161,7 +161,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 /* ---------- about ---------- */
 .about { text-align: center; }
 .about__text { font-family: var(--serif-jp); font-size: 15px; line-height: 2.2; margin: 0 0 1.6em; }
-.about__text--strong { font-size: 20px; letter-spacing: .12em; color: var(--gold); margin: 2.4em 0 0; }
+.about__text--strong { font-size: clamp(18px, 5.2vw, 26px); font-weight: 600; letter-spacing: .06em; white-space: nowrap; color: var(--gold); margin: 2.4em 0 0; text-shadow: 2px 2px 0 var(--ink); }
 
 /* ---------- reasons ---------- */
 .reasons { background: var(--bg-2); }
