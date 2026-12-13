@@ -138,26 +138,23 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .hero__media::after { color: rgba(255,255,255,.5); place-items: start center; padding-top: calc(var(--header-h) + 16px); }
 .hero__inner { position: relative; z-index: 2; padding: calc(var(--header-h) + 24px) 24px 84px; /* 84px = 下部固定CTA分 */ width: min(1080px, 100%); margin-inline: auto; }
 .hero__place { font-family: var(--serif-en); letter-spacing: 0.35em; color: var(--gold-soft); margin: 0 0 14px; font-size: 14px; }
-.hero__copy { font-family: var(--serif-jp); font-size: clamp(30px, 8.6vw, 58px); line-height: 1.5; letter-spacing: 0.12em; }
+.hero__copy { font-family: var(--serif-jp); font-size: clamp(28px, 7.6vw, 58px); line-height: 1.5; letter-spacing: 0.12em; }
 .hero__lead { opacity: .92; margin: 12px 0 20px; font-size: 14px; line-height: 1.8; }
 .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero__cta .btn { flex: 1 1 0; padding: 0 10px; white-space: nowrap; font-size: 13px; letter-spacing: .06em; }
 
-/* hero: 3つの「来店の理由」 */
-.hero__points {
-  list-style: none; margin: 0; padding: 0;
-  display: grid; grid-template-columns: 1fr;
-  border-top: 1px solid rgba(255,255,255,.25);
-}
-.hero__points li {
-  display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 12px;
-  padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.25);
-}
-.hero__points-label { font-size: 12px; letter-spacing: .12em; color: var(--gold-soft); }
-.hero__points-value { font-family: var(--serif-en); font-size: 26px; line-height: 1.1; font-weight: 600; text-align: right; }
-.hero__points-value small { font-size: .55em; margin: 0 2px; opacity: .8; }
-.hero__points-value--jp { font-family: var(--serif-jp); font-size: 20px; }
-.hero__points-sub { grid-column: 1 / -1; font-size: 11px; color: rgba(255,255,255,.7); line-height: 1.6; }
+/* hero: オファー（飲み放題・歌い放題／1セット料金）を最大に */
+.hero__offer { border: 1px solid rgba(255,255,255,.45); background: rgba(20,17,14,.45); backdrop-filter: blur(4px); padding: 16px 18px 14px; }
+.hero__offer-title { margin: 0 0 8px; font-family: var(--serif-jp); font-size: 15px; letter-spacing: .08em; line-height: 1.4; }
+.hero__offer-title strong { display: block; font-size: 30px; font-weight: 600; letter-spacing: .06em; color: #fff; }
+.hero__offer-prices { display: flex; align-items: center; gap: 14px; border-top: 1px solid rgba(255,255,255,.25); padding-top: 10px; }
+.hero__offer-set { font-family: var(--sans); font-size: 12px; letter-spacing: .12em; color: var(--dark); background: var(--gold-soft); padding: 2px 8px; font-weight: 600; }
+.hero__offer-price { margin: 0; font-family: var(--serif-en); font-variant-numeric: lining-nums; font-size: 34px; font-weight: 600; line-height: 1; white-space: nowrap; }
+.hero__offer-price span { font-family: var(--sans); font-size: 12px; font-weight: 500; margin-right: 4px; color: var(--gold-soft); vertical-align: middle; }
+.hero__points { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; }
+.hero__points li { display: flex; gap: 8px; align-items: baseline; }
+.hero__points-label { font-size: 11px; letter-spacing: .12em; color: var(--gold-soft); }
+.hero__points-value { font-family: var(--serif-jp); }
 .hero__tbc { margin: 8px 0 16px; line-height: 1; }
 
 /* ---------- about ---------- */
@@ -258,12 +255,14 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   }
   .section { padding: 140px 0; }
   .hero__inner { padding: 0 40px 96px; }
-  .hero__copy { font-size: 64px; }
-  .hero__points { grid-template-columns: repeat(3, 1fr); max-width: 860px; border-top: 0; gap: 16px; }
-  .hero__points li { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 20px 22px; border: 1px solid rgba(255,255,255,.3); background: rgba(20,17,14,.35); backdrop-filter: blur(4px); }
-  .hero__points-value { font-size: 40px; text-align: left; }
-  .hero__points-value--jp { font-size: 26px; padding: 6px 0; }
-  .hero__points-sub { font-size: 12px; }
+  .hero__copy { font-size: 52px; }
+  .hero__offer { display: inline-block; padding: 24px 32px 20px; }
+  .hero__offer-title { font-size: 18px; }
+  .hero__offer-title strong { display: inline; font-size: 40px; margin-left: 8px; }
+  .hero__offer-prices { gap: 28px; padding-top: 14px; }
+  .hero__offer-price { font-size: 52px; }
+  .hero__offer-price span { font-size: 14px; }
+  .hero__points { font-size: 15px; gap: 8px 32px; }
   .hero__cta .btn { flex: 0 0 220px; font-size: 14px; }
   .reasons__list { grid-template-columns: repeat(4, 1fr); gap: 16px; }
   .reasons__list li { padding: 40px 28px; }
