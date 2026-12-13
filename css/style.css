@@ -155,7 +155,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .hero__points li { display: flex; gap: 8px; align-items: baseline; }
 .hero__points-label { font-size: 11px; letter-spacing: .12em; color: var(--gold-soft); }
 .hero__points-value { font-family: var(--serif-jp); }
-.hero__tbc { margin: 8px 0 16px; line-height: 1; }
+.hero__cta { margin-top: 20px; }
 
 /* ---------- about ---------- */
 .about { text-align: center; }
