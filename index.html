@@ -128,12 +128,72 @@
           </div>
         </div>
 
+        <!--
+          ▼ クレーム防止のための詳細欄
+          「要記入」の部分（class="fill"）を実際のルールに書き換えてください。
+          書き換えたら class="fill" の span を外し、文字だけ残します。
+        -->
         <dl class="price__sub">
-          <div><dt>チャーム（お通し）</dt><dd>500円</dd></div>
-          <div><dt>延長</dt><dd>1,500円 / 1時間</dd></div>
-          <div><dt>スタッフドリンク</dt><dd>1,000円</dd></div>
+          <div>
+            <dt>チャーム（お通し）</dt><dd>500円</dd>
+            <p class="price__detail"><span class="fill">要記入：お一人様ごと／1組ごと、何が出るか</span></p>
+          </div>
+          <div>
+            <dt>延長</dt><dd>1,500円 / 1時間</dd>
+            <p class="price__detail"><span class="fill">要記入：自動延長か、スタッフから声をかけるか／30分単位があるか</span></p>
+          </div>
+          <div>
+            <dt>スタッフドリンク</dt><dd>1,000円</dd>
+            <p class="price__detail">お客様からご注文いただいた場合のみ発生します。<span class="fill">要記入：この運用で正しいか</span></p>
+          </div>
         </dl>
-        <p class="price__foot">※ フード・ショット・ボトルは別料金です。</p>
+
+        <div class="price__box">
+          <h3 class="price__box-title">セット料金に含まれるもの・含まれないもの</h3>
+          <div class="price__incl">
+            <div>
+              <p class="price__incl-head price__incl-head--yes">含まれるもの</p>
+              <ul>
+                <li>2時間の飲み放題<br><span class="fill">要記入：対象ドリンク（例：ビール・ハイボール・サワー など）</span></li>
+                <li>2時間のカラオケ歌い放題</li>
+              </ul>
+            </div>
+            <div>
+              <p class="price__incl-head price__incl-head--no">含まれないもの（別料金）</p>
+              <ul>
+                <li>チャーム（お通し）</li>
+                <li>フード</li>
+                <li>ショット・ボトル<br><span class="fill">要記入：飲み放題対象外のドリンク</span></li>
+                <li>スタッフドリンク</li>
+                <li>延長料金</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="price__box">
+          <h3 class="price__box-title">お会計の例</h3>
+          <p class="price__example-case">男性1名・女性1名で、2時間ご利用の場合</p>
+          <table class="price__example">
+            <tr><td>セット料金（男性）</td><td>3,000円</td></tr>
+            <tr><td>セット料金（女性）</td><td>2,000円</td></tr>
+            <tr><td>チャーム × 2名</td><td>1,000円</td></tr>
+            <tr class="price__example-total"><td>合計</td><td>6,000円</td></tr>
+          </table>
+          <p class="price__detail"><span class="fill">要確認：チャームがお一人様ごとの場合の計算です。税込か税抜か、サービス料の有無も追記</span></p>
+        </div>
+
+        <div class="price__box">
+          <h3 class="price__box-title">ご利用前にご確認ください</h3>
+          <dl class="price__rules">
+            <div><dt>税・サービス料</dt><dd><span class="fill">要記入：表示は税込／税抜、サービス料の有無</span></dd></div>
+            <div><dt>時間の数え方</dt><dd><span class="fill">要記入：入店時からか、着席・注文時からか</span></dd></div>
+            <div><dt>延長のご案内</dt><dd><span class="fill">要記入：終了前に声をかけるか</span></dd></div>
+            <div><dt>ラストオーダー</dt><dd><span class="fill">要記入：飲み放題終了の何分前か</span></dd></div>
+            <div><dt>お支払い方法</dt><dd><span class="fill">要記入：現金・カード・QRコード決済の可否</span></dd></div>
+            <div><dt>その他</dt><dd><span class="fill">要記入：注意事項があれば（例：グラス交換のルールなど）</span></dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
