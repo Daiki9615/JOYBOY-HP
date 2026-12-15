@@ -360,3 +360,10 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   .nav__dm { display: inline-flex; align-items: center; padding: 6px 18px; border: 1px solid currentColor; }
   .header.is-scrolled .nav__dm { background: var(--ink); color: #fff; border-color: var(--ink); }
 }
+
+/* 料金シミュレーション */
+.price__sims { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.price__example caption { text-align: left; font-family: var(--serif-en); letter-spacing: .2em; color: var(--gold); font-size: 13px; padding-bottom: 4px; }
+.price__sims .price__example { font-size: 13px; }
+.price__sims .price__example-total td:last-child { font-size: 20px; }
+.price__example-case--2 { margin-top: 28px !important; }
