@@ -366,3 +366,62 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .price__sims .price__example td { white-space: nowrap; }
 .price__sims .price__example-total td:last-child { font-size: 18px; }
 @media (max-width: 380px) { .price__sims { grid-template-columns: 1fr; } }
+
+/* =========================================================
+   証拠セクション（数字・Instagram・口コミ・イベント・スタッフ）
+   ========================================================= */
+/* ① 数字：濃色で目立たせる */
+.numbers { background: var(--dark); color: #fff; }
+.numbers .title::after { background: var(--gold-soft); }
+.numbers .eyebrow { color: var(--gold-soft); }
+.numbers__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.15); }
+.numbers__grid li { background: var(--dark); padding: 22px 16px; }
+.numbers__value { margin: 0; font-family: var(--serif-en); font-variant-numeric: lining-nums; font-size: 40px; font-weight: 600; line-height: 1; color: var(--gold-soft); }
+.numbers__value small { font-family: var(--sans); font-size: 14px; margin-left: 2px; color: #fff; }
+.numbers__label { margin: 10px 0 4px; font-size: 13px; font-weight: 700; line-height: 1.5; }
+.numbers__note { margin: 0; font-size: 12px; color: rgba(255,255,255,.65); line-height: 1.6; }
+
+/* ② Instagram */
+.insta__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.insta__grid .ph { aspect-ratio: 1 / 1; display: block; }
+.insta__cta { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+.insta__cta .btn { padding: 0 8px; font-size: 13px; white-space: nowrap; }
+
+/* 白同士が続く箇所の区切り */
+.price, .voices, .reserve { border-top: 1px solid var(--line); }
+
+/* ④ 口コミ */
+.voices { text-align: center; }
+.voices__score { margin: -12px 0 24px; font-size: 15px; }
+.voices__star { color: var(--gold); font-size: 20px; }
+.voices__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; text-align: left; }
+.voices__list li { background: var(--bg-2); padding: 20px; position: relative; }
+.voices__list li::before { content: "“"; position: absolute; top: 4px; left: 12px; font-family: var(--serif-en); font-size: 40px; color: var(--gold); line-height: 1; }
+.voices__text { margin: 8px 0 8px; font-size: 14px; line-height: 1.8; }
+.voices__src { margin: 0; font-size: 12px; color: var(--muted); text-align: right; }
+.faq { border-top: 0; }
+
+/* ③ イベント */
+.events { background: var(--bg-2); }
+.events__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.events__grid .ph { aspect-ratio: 4 / 3; margin-bottom: 10px; }
+.events__when { margin: 0; font-family: var(--serif-jp); font-size: 12px; color: var(--gold); letter-spacing: .1em; }
+.events__grid h3 { font-family: var(--serif-jp); font-size: 15px; line-height: 1.5; margin: 2px 0 4px; }
+.events__grid p:last-child { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.6; }
+.events__next { margin: 28px 0 0; text-align: center; font-family: var(--serif-jp); }
+
+/* ⑥ スタッフ（白背景に） */
+.staff { background: var(--bg); }
+.staff__profile { margin: 6px 0 0; font-size: 12px; }
+.staff__profile div { display: flex; gap: 6px; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.staff__profile dt { color: var(--gold); white-space: nowrap; }
+.staff__profile dd { margin: 0; color: var(--muted); }
+
+@media (min-width: 900px) {
+  .numbers__grid { grid-template-columns: repeat(3, 1fr); }
+  .numbers__grid li { padding: 32px 28px; }
+  .numbers__value { font-size: 56px; }
+  .insta__grid { grid-template-columns: repeat(6, 1fr); }
+  .insta__cta { max-width: 520px; margin-inline: auto; }
+  .events__grid { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+}
