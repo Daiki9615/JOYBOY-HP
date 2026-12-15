@@ -315,10 +315,13 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .cta-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); text-align: center; }
 
 /* about: scenes */
-.scenes { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 12px; text-align: left; }
-.scene { background: var(--bg-2); padding: 20px 22px; border-left: 2px solid var(--gold); }
-.scene__title { margin: 0 0 6px; font-family: var(--serif-jp); font-size: 17px; font-weight: 600; }
-.scene__text { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.8; }
+.scenes { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 16px; text-align: left; }
+.scene { background: var(--dark); color: #fff; overflow: hidden; }
+.scene__media { aspect-ratio: 16 / 10; }
+.scene__body { padding: 22px 22px 26px; }
+.scene__label { margin: 0 0 10px; font-family: var(--serif-en); font-size: 14px; letter-spacing: .2em; color: var(--gold-soft); }
+.scene__catch { margin: 0 0 12px; font-family: var(--serif-jp); font-size: clamp(24px, 6.6vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: .04em; }
+.scene__text { margin: 0; font-size: 14px; color: rgba(255,255,255,.75); line-height: 1.8; }
 
 /* faq */
 .faq { background: var(--bg-2); }
@@ -349,7 +352,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .nav__dm { display: inline-flex; padding: 10px 28px; background: var(--ink); color: #fff !important; }
 
 @media (min-width: 900px) {
-  .scenes { grid-template-columns: 1fr 1fr; }
+  .scenes { grid-template-columns: repeat(3, 1fr); }
   .reserve__steps { grid-template-columns: repeat(3, 1fr); }
   .reserve__sub { grid-template-columns: 1fr 1fr; }
     .hero__offer-note { font-size: 13px; }
@@ -452,14 +455,6 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .guide__list a span { flex: 0 0 auto; }
 @media (min-width: 900px) { .empathy__list { grid-template-columns: 1fr 1fr; } }
 
-/* ===== 一晩の流れ ===== */
-.night { margin: 40px 0 8px; text-align: left; }
-.night__title { font-family: var(--serif-jp); font-weight: 600; font-size: 17px; text-align: center; margin: 0 0 18px; }
-.night__list { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid var(--gold-soft); }
-.night__list li { position: relative; padding: 0 0 18px 22px; }
-.night__list li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
-.night__time { display: block; font-family: var(--serif-en); font-size: 20px; color: var(--gold); line-height: 1.2; }
-.night__list p { margin: 2px 0 0; font-size: 15px; line-height: 1.7; }
 
 /* ===== FAQ 会話形式 ===== */
 .faq__item dd strong { color: var(--ink); font-weight: 600; }
