@@ -259,7 +259,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 /* ---------- fixed CTA (SP) ---------- */
 .fixed-cta {
   position: fixed; inset: auto 0 0; z-index: 40;
-  display: grid; grid-template-columns: 1fr 1.2fr 1fr;
+  display: grid; grid-template-columns: 1fr 2.4fr 1fr;
   background: rgba(255, 255, 255, 0.97); border-top: 1px solid var(--line);
   padding-bottom: env(safe-area-inset-bottom);
 }
@@ -425,3 +425,41 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
   .insta__cta { max-width: 520px; margin-inline: auto; }
   .events__grid { grid-template-columns: repeat(4, 1fr); gap: 24px; }
 }
+
+/* ===== CTAボタン統一 ===== */
+.hero__cta .btn--gold { flex: 1 1 100%; font-size: 14px; }
+.fixed-cta__btn--gold { letter-spacing: .02em; }
+.insta__cta--stack { grid-template-columns: 1fr; }
+.insta__cta--stack .btn { width: 100%; }
+@media (min-width: 900px) {
+  .hero__cta .btn--gold { flex: 0 0 280px; }
+}
+
+/* ===== 悩みの共感＋迷う人の入口 ===== */
+.empathy { background: var(--bg-2); text-align: center; }
+.empathy__title { font-family: var(--serif-jp); font-weight: 600; font-size: clamp(24px, 6.4vw, 34px); letter-spacing: .06em; line-height: 1.6; margin: 0 0 28px; }
+.empathy__list { list-style: none; margin: 0 0 32px; padding: 0; display: grid; gap: 10px; text-align: left; }
+.empathy__list li { background: #fff; padding: 16px 18px 16px 46px; position: relative; font-size: 15px; line-height: 1.7; }
+.empathy__list li::before { content: "✓"; position: absolute; left: 18px; top: 15px; color: var(--gold); font-weight: 700; }
+.empathy__answer { font-family: var(--serif-jp); font-weight: 600; font-size: clamp(22px, 6vw, 32px); color: var(--gold); text-shadow: 1px 1px 2px rgba(26,23,20,.35); letter-spacing: .06em; line-height: 1.6; margin: 0 0 28px; }
+.guide { margin-top: 40px; border: 1px solid var(--line); background: #fff; padding: 22px 20px; text-align: left; }
+.guide__title { font-family: var(--serif-jp); font-weight: 600; font-size: 15px; margin: 0 0 12px; text-align: center; }
+.guide__list { list-style: none; margin: 0; padding: 0; }
+.guide__list li + li { border-top: 1px solid var(--line); }
+.guide__list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 4px; font-size: 13px; color: var(--muted); }
+.guide__list a span { font-size: 15px; color: var(--ink); font-weight: 500; }
+.guide__list a::after { content: "→"; color: var(--gold); margin-left: auto; }
+.guide__list a span { flex: 0 0 auto; }
+@media (min-width: 900px) { .empathy__list { grid-template-columns: 1fr 1fr; } }
+
+/* ===== 一晩の流れ ===== */
+.night { margin: 40px 0 8px; text-align: left; }
+.night__title { font-family: var(--serif-jp); font-weight: 600; font-size: 17px; text-align: center; margin: 0 0 18px; }
+.night__list { list-style: none; margin: 0; padding: 0 0 0 4px; border-left: 2px solid var(--gold-soft); }
+.night__list li { position: relative; padding: 0 0 18px 22px; }
+.night__list li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--gold); }
+.night__time { display: block; font-family: var(--serif-en); font-size: 20px; color: var(--gold); line-height: 1.2; }
+.night__list p { margin: 2px 0 0; font-size: 15px; line-height: 1.7; }
+
+/* ===== FAQ 会話形式 ===== */
+.faq__item dd strong { color: var(--ink); font-weight: 600; }
