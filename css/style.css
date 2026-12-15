@@ -146,7 +146,7 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 /* hero: オファー（飲み放題・歌い放題／1セット料金）を最大に */
 .hero__offer { max-width: 100%; border: 1px solid rgba(255,255,255,.45); background: rgba(20,17,14,.45); backdrop-filter: blur(4px); padding: 16px 18px 14px; }
 .hero__offer-title { margin: 0 0 8px; font-family: var(--serif-jp); font-size: 15px; letter-spacing: .08em; line-height: 1.4; }
-.hero__offer-title strong { display: block; font-size: 30px; font-weight: 600; letter-spacing: .06em; color: #fff; }
+.hero__offer-title strong { display: block; font-size: clamp(24px, 7.6vw, 30px); font-weight: 600; letter-spacing: .04em; white-space: nowrap; color: #fff; }
 .hero__offer-prices { display: flex; align-items: center; gap: 10px; min-width: 0; border-top: 1px solid rgba(255,255,255,.25); padding-top: 10px; }
 .hero__offer-set { font-family: var(--sans); font-size: 12px; letter-spacing: .12em; color: var(--dark); background: var(--gold-soft); padding: 2px 8px; font-weight: 600; }
 .hero__offer-price { margin: 0; font-family: var(--serif-en); font-variant-numeric: lining-nums; font-size: clamp(24px, 7.4vw, 34px); font-weight: 600; line-height: 1; white-space: nowrap; }
@@ -471,3 +471,10 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .guide__list a small { display: block; font-size: 11px; color: var(--muted); }
 .guide__list a em { font-style: normal; text-align: right; color: var(--ink); font-weight: 600; }
 .guide__list a em small { font-weight: 400; }
+
+/* ===== FV 営業時間 ===== */
+.hero__hours { margin: 18px 0 0; display: flex; align-items: baseline; gap: 14px; }
+.hero__hours-label { font-family: var(--serif-en); font-size: 13px; letter-spacing: .2em; color: var(--gold-soft); }
+.hero__hours-time { font-family: var(--serif-en); font-size: clamp(34px, 9.6vw, 48px); line-height: 1; color: #fff; letter-spacing: .02em; font-variant-numeric: lining-nums; font-weight: 600; white-space: nowrap; }
+.hero__hours-sep { margin: 0 .18em; color: var(--gold-soft); }
+.hero__hours-time small { font-family: var(--sans); font-size: .4em; margin-right: .1em; vertical-align: .35em; }
