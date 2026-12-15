@@ -367,3 +367,6 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 .price__sims .price__example { font-size: 13px; }
 .price__sims .price__example-total td:last-child { font-size: 20px; }
 .price__example-case--2 { margin-top: 28px !important; }
+.price__sims .price__example td { white-space: nowrap; }
+.price__sims .price__example-total td:last-child { font-size: 18px; }
+@media (max-width: 380px) { .price__sims { grid-template-columns: 1fr; } }
