@@ -458,3 +458,16 @@ h1, h2, h3 { margin: 0; font-weight: 600; }
 
 /* ===== FAQ 会話形式 ===== */
 .faq__item dd strong { color: var(--ink); font-weight: 600; }
+
+/* ===== 客層・口コミ ===== */
+.crowd { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); }
+.crowd li { padding: 16px 6px; display: grid; gap: 4px; justify-items: center; }
+.crowd li + li { border-left: 1px solid var(--line); }
+.crowd__value { font-family: var(--serif-en); font-size: clamp(20px, 5.4vw, 28px); color: var(--gold); line-height: 1.2; white-space: nowrap; }
+.crowd__value small { font-family: var(--sans); font-size: .5em; margin: 0 1px; }
+.crowd li:last-child .crowd__value { font-family: var(--serif-jp); font-size: clamp(15px, 4.2vw, 20px); font-weight: 600; }
+.crowd__label { font-size: 12px; color: var(--muted); }
+.voices__tag { margin: 0 0 4px 24px; font-size: 12px; color: var(--gold); font-weight: 600; letter-spacing: .06em; }
+.guide__list a small { display: block; font-size: 11px; color: var(--muted); }
+.guide__list a em { font-style: normal; text-align: right; color: var(--ink); font-weight: 600; }
+.guide__list a em small { font-weight: 400; }
